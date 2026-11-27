@@ -4,6 +4,11 @@ Den 서버의 배포 기록입니다(도구 응답, 서비스 화면, 사용 문
 
 Deployments of the Den server (tool responses, service screens, usage documentation), in Korean. Weekly knowledge-pack changes are listed on the change page of the usage documentation.
 
+## 2026-11-26
+- 공식 근거 검색과 답변 조립을 다듬어, 질문에 맞는 출처가 더 안정적으로 이어지도록 개선했습니다.
+- KCS 기준 코드를 적은 질문에서 같은 분야의 KDS 조항이 근거에서 빠지던 문제를 고쳤습니다.
+- Den이 정리한 실무 규칙이 기준 조항 인용 카드에 섞여 나오지 않도록 분리했습니다.
+
 ## 2026-11-20
 - 사용 문서에 변경 기록 면을 더했습니다(https://mcp.den.archi/docs/changes). 지식 판의 주별 변경(새 항목, 내용 갱신, 제외)을 매일 갱신합니다.
 - 기준 조항 번호를 지정한 질문이 그 조항을 정확히 찾도록 고쳤습니다. 1.5m 같은 치수를 조항 번호로 읽던 문제도 고쳤습니다.
