@@ -4,6 +4,12 @@ Den 서버의 배포 기록입니다(도구 응답, 서비스 화면, 사용 문
 
 Deployments of the Den server (tool responses, service screens, usage documentation), in Korean. Weekly knowledge-pack changes are listed on the change page of the usage documentation.
 
+## 2026-11-27
+- KCS 기준 코드를 적은 질문에서 분야가 다른 KDS 조항이 근거에 섞이던 문제를 고쳤습니다. 같은 분야의 KDS 조항만 남깁니다.
+- BIM 납품과 상세 수준(LOD)을 묻는 질문에서 공식 BIM 지침 근거를 찾도록 검색을 고쳤습니다.
+- 같은 판단을 담은 질의회신이 여럿이면 응답 근거에 함께 남기도록 고쳤습니다.
+- 질문에 적힌 기준 코드와 법령 관계로 설계 도서 검토의 출처를 찾도록 검색을 보완했습니다.
+
 ## 2026-11-26
 - 공식 근거 검색과 답변 조립을 다듬어, 질문에 맞는 출처가 더 안정적으로 이어지도록 개선했습니다.
 - KCS 기준 코드를 적은 질문에서 같은 분야의 KDS 조항이 근거에서 빠지던 문제를 고쳤습니다.
