@@ -4,6 +4,12 @@ Den 서버의 배포 기록입니다(도구 응답, 서비스 화면, 사용 문
 
 Deployments of the Den server (tool responses, service screens, usage documentation), in Korean. Weekly knowledge-pack changes are listed on the change page of the usage documentation.
 
+## 2026-12-03
+- 서비스 화면에서 연결을 시작하면 커넥터 주소와 다음 단계를 바로 안내하도록 고쳤습니다.
+- 가설·안전관리 질문에서 같은 공식 좌표의 근거가 중복되어 나오지 않도록 정리하고, 질문 표현이 달라도 공식 조항을 먼저 찾도록 검색을 보완했습니다.
+- 특허 공법, 하자담보책임기간, 국가계약 입찰을 묻는 질문에서 관련 법령과 공식 답을 더 잘 찾도록 검색을 보완했습니다.
+- KRCCS와 KWCS 기준 코드를 적은 질문을 기준 검색으로 읽도록 고쳤습니다.
+
 ## 2026-11-27
 - KCS 기준 코드를 적은 질문에서 분야가 다른 KDS 조항이 근거에 섞이던 문제를 고쳤습니다. 같은 분야의 KDS 조항만 남깁니다.
 - BIM 납품과 상세 수준(LOD)을 묻는 질문에서 공식 BIM 지침 근거를 찾도록 검색을 고쳤습니다.
