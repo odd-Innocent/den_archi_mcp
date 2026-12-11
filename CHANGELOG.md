@@ -4,6 +4,14 @@ Den 서버의 배포 기록입니다(도구 응답, 서비스 화면, 사용 문
 
 Deployments of the Den server (tool responses, service screens, usage documentation), in Korean. Weekly knowledge-pack changes are listed on the change page of the usage documentation.
 
+## 2026-12-05
+- ChatGPT 연결 등록에서 콜백 주소 형식과 로컬 돌아오기 주소를 올바르게 처리하도록 고쳤습니다.
+- 거푸집 개념을 따라갈 때 표준시장단가 항목이 결과 칸을 차지하지 않게 해 공정 항목이 먼저 보이도록 고쳤습니다.
+- 공법이나 방법을 묻는 질문에 관련 없는 법규 검색이 덧붙지 않도록 고쳤습니다.
+
+## 2026-12-04
+- 건설기준의 코드와 절을 함께 적은 질문에서 요청한 조항이 응답을 만드는 과정에 빠지지 않도록 검색을 보완했습니다.
+
 ## 2026-12-03
 - 서비스 화면에서 연결을 시작하면 커넥터 주소와 다음 단계를 바로 안내하도록 고쳤습니다.
 - 가설·안전관리 질문에서 같은 공식 좌표의 근거가 중복되어 나오지 않도록 정리하고, 질문 표현이 달라도 공식 조항을 먼저 찾도록 검색을 보완했습니다.
