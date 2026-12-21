@@ -4,6 +4,15 @@ Den 서버의 배포 기록입니다(도구 응답, 서비스 화면, 사용 문
 
 Deployments of the Den server (tool responses, service screens, usage documentation), in Korean. Weekly knowledge-pack changes are listed on the change page of the usage documentation.
 
+## 2026-12-15
+- 콘솔의 연결 화면을 Claude, ChatGPT, Gemini, 터미널로 나누어 쓰는 앱에 맞는 연결 방법을 바로 볼 수 있게 했습니다.
+- 가입 화면에 자동 가입을 막는 확인 절차(Cloudflare Turnstile)를 더했습니다.
+
+## 2026-12-14
+- 의견을 보내는 feedback 도구는 사용자가 Den에 의견을 전해 달라고 요청했을 때만 부르도록 안내를 바꾸고, 도구 응답에 붙던 설문을 뺐습니다.
+- 연결 안내에 이름과 주소가 채워진 상태로 Claude의 커넥터 추가 창을 여는 단추를 더했습니다.
+- 가입할 때 이메일 주소를 확인하고, 확인을 마친 계정만 쓸 수 있도록 바꿨습니다.
+
 ## 2026-12-05
 - ChatGPT 연결 등록에서 콜백 주소 형식과 로컬 돌아오기 주소를 올바르게 처리하도록 고쳤습니다.
 - 거푸집 개념을 따라갈 때 표준시장단가 항목이 결과 칸을 차지하지 않게 해 공정 항목이 먼저 보이도록 고쳤습니다.
