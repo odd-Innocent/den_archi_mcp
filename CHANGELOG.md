@@ -4,6 +4,14 @@ Den 서버의 배포 기록입니다(도구 응답, 서비스 화면, 사용 문
 
 Deployments of the Den server (tool responses, service screens, usage documentation), in Korean. Weekly knowledge-pack changes are listed on the change page of the usage documentation.
 
+## 2026-12-22
+- 로그인하지 않은 상태로 Den 주소에 연결하면 연결 단계에서 로그인을 먼저 요청합니다.
+- 도구 응답이 길면 뒤쪽 항목을 줄이고, 줄인 항목 수를 응답에 함께 표시합니다.
+- 주차단위구획 일반형과 확장형을 설명하는 항목의 치수를 현행 주차장법 시행규칙에 맞게 고치고, 조경기준의 용도지역별 식재 수량을 현행 고시에 맞게 고쳤습니다.
+- 조경기준, 해체공사감리와 공동주택 하자 판정 관련 조문, 철도와 농업생산기반 분야 설계기준(KDS)을 보강했습니다.
+- 가입 확인 메일에 가입 뒤 이용 순서를 더하고, 확인을 마치면 Claude 연결 방법과 작업 예시를 담은 사용 안내 메일을 보냅니다.
+- 이용약관의 수집 항목에 Google 계정 식별자를 더했습니다.
+
 ## 2026-12-15
 - 콘솔의 연결 화면을 Claude, ChatGPT, Gemini, 터미널로 나누어 쓰는 앱에 맞는 연결 방법을 바로 볼 수 있게 했습니다.
 - 가입 화면에 자동 가입을 막는 확인 절차(Cloudflare Turnstile)를 더했습니다.
