@@ -80,7 +80,7 @@ den.archi/den.mcpb           Claude Desktop 확장
 }
 ```
 
-- 도구 목록 조회(`initialize` · `tools/list`)는 키 없이 가능합니다.
+- 도구 목록 조회(`initialize` · `tools/list`)에도 로그인 또는 API 키가 필요합니다.
 - 도구 호출에는 가입한 계정의 인증이 필요합니다.
 
 ## 기록 범위
@@ -177,7 +177,7 @@ Clients without custom connector authentication send an API key in the request h
 }
 ```
 
-- Discovery (`initialize`, `tools/list`) is available without a key.
+- Discovery (`initialize`, `tools/list`) also requires a login or an API key.
 - Tool calls require authentication with a Den account.
 
 ### Records

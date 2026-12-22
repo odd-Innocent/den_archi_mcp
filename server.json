@@ -16,7 +16,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional. Bearer <Den API key> for direct HTTP access. Clients with custom connector support use OAuth instead. Discovery (initialize, tools/list) is available without a key.",
+          "description": "Optional. Bearer <Den API key> for direct HTTP access. Clients with custom connector support use OAuth instead. Discovery (initialize, tools/list) also requires a login or a key.",
           "isRequired": false,
           "isSecret": true,
           "format": "string"

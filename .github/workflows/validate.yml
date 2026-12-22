@@ -49,13 +49,17 @@ jobs:
           CALL=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 -X POST "$URL" \
             -H 'Content-Type: application/json' \
             -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"k_snippets","arguments":{"question":"x"}}}')
-          # tools/list is intentionally open so registries can discover the catalog
-          LIST=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 -X POST "$URL" \
+          # discovery needs a login too (since 2026-12-22). The 401 must point clients
+          # to the OAuth metadata, and that metadata must be readable, or login cannot start.
+          LIST=$(curl -s -o /dev/null -D head.txt -w '%{http_code}' --max-time 30 -X POST "$URL" \
             -H 'Content-Type: application/json' \
             -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}')
-          echo "tools/call=$CALL tools/list=$LIST"
+          META=$(tr -d '\r' < head.txt | sed -nE 's/^www-authenticate:.*resource_metadata="([^"]+)".*/\1/Ip' | head -1)
+          echo "tools/call=$CALL tools/list=$LIST metadata=$META"
           test "$CALL" = "401" || { echo "::error::serving must require auth (got $CALL)"; exit 1; }
-          test "$LIST" = "200" || { echo "::error::discovery must stay open (got $LIST)"; exit 1; }
+          test "$LIST" = "401" || { echo "::error::discovery must require auth (got $LIST)"; exit 1; }
+          test -n "$META" || { echo "::error::401 carries no OAuth metadata address"; exit 1; }
+          curl -sSf --max-time 30 "$META" | python3 -c "import json,sys; d=json.load(sys.stdin); assert d.get('authorization_servers'), 'no authorization server'; print('oauth metadata ok')"
 
       - name: links in README resolve
         run: |
