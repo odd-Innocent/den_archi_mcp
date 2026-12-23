@@ -4,6 +4,12 @@ Den 서버의 배포 기록입니다(도구 응답, 서비스 화면, 사용 문
 
 Deployments of the Den server (tool responses, service screens, usage documentation), in Korean. Weekly knowledge-pack changes are listed on the change page of the usage documentation.
 
+## 2026-12-23
+- 검색된 기준 조항이 표를 따르도록 정한 경우, 그 표가 Den에 있으면 표의 원문을 응답에 함께 제공합니다(최대 2개).
+- KDS 34 50 50의 주차구획 치수표가 응답에 포함되면 현행 주차장법 시행규칙 제3조의 치수와 출처를 함께 안내합니다.
+- 건축사법, 건설기술 진흥법, 건축물관리법과 건축물의 구조기준 등에 관한 규칙에서 빠져 있던 조문을 보강했습니다.
+- 여러 항목을 묶은 긴 조항보다 질문의 답을 담은 개별 조항이 먼저 나오도록 검색 순서를 조정했습니다.
+
 ## 2026-12-22
 - 로그인하지 않은 상태로 Den 주소에 연결하면 연결 단계에서 로그인을 먼저 요청합니다.
 - 도구 응답이 길면 뒤쪽 항목을 줄이고, 줄인 항목 수를 응답에 함께 표시합니다.
